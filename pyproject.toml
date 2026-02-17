@@ -1,0 +1,7 @@
+[project]
+name = "secret-manager"
+version = "0.1.0"
+description = "Securely store and retrieve secrets from CLI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["typer>=0.12.0", "rich>=13.0.0", "cryptography>=41.0.0", "pyperclip>=1.8.0"]
